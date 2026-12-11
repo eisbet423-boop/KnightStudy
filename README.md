@@ -1,2 +1,2 @@
-# KnightStudy
-chess.com AI teacher 
+# Knight Study Mobile — Android prototype
+Open this directory in Android Studio, install SDK 35 and use JDK 17. Sync Gradle, then Build > Build APK(s). The debug APK is app/build/outputs/apk/debug/app-debug.apk. Install it on Android 8+. Open the app, tap Open floating study panel, grant display-over-other-apps permission, return and tap again. Drag the title to move; minus collapses; X closes. The floating panel runs the bundled offline practice board with Stockfish WASM, FEN input, arrows and auto modes. It does not capture Chess.com screens, read live games or draw on external boards. Enter a completed-game FEN manually. Android may terminate the background service; reopen from the app. No SDK or Gradle is available in the creation environment, so compilation and device behavior are untested. Original engine and license files are in assets.
